@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- 2025-05-23: docs(core): add validation middleware
 - 2025-06-22: Fix race condition
 - 2025-07-14: Fix broken unit test
 - 2025-10-15: style(api): remove dead code
