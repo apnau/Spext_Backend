@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- 2025-07-14: Fix broken unit test
 - 2025-10-15: style(api): remove dead code
 - 2025-11-01: style(utils): remove dead code
 - 2025-12-05: Adjust API response format
