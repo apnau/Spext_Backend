@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- 2025-11-01: style(utils): remove dead code
 - 2025-12-05: Adjust API response format
 - 2026-01-19: feat(ui): resolve timeout on slow networks
 - 2026-02-21: feat(api): handle empty payload
