@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- 2026-01-19: feat(ui): resolve timeout on slow networks
 - 2026-02-21: feat(api): handle empty payload
 - 2026-02-19: Update logging output
 - 2026-03-07: style(core): update cache TTL
